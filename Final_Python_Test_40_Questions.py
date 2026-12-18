@@ -1,7 +1,3 @@
-# FINAL PYTHON TEST - QUESTIONS WITH SOLUTIONS
-# Beginner-friendly student version
-# Run one question at a time, or run the complete file.
-# Change the sample values to practise with your own inputs.
 
 
 # Question 1: Reverse a number without converting it into a string.
